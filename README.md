@@ -13,3 +13,5 @@ make
 ```
 ./reverse "Hello World"
 ```
+
+Example: `./reverse hello` prints `olleh`.
