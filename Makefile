@@ -3,7 +3,8 @@ NAME	=	reverse
 SRC	=	src/main.c	\
 		src/my_putstr.c	\
 		src/my_strlen.c	\
-		src/my_revstr.c
+		src/my_revstr.c	\
+		src/my_strlowcase.c
 
 OBJ	=	$(SRC:.c=.o)
 
