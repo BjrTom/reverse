@@ -9,7 +9,7 @@ on:
         description: Section to check
         required: true
         type: choice
-        options: ["01", "02", "03", "04", "05", "06"]
+        options: ["00", "01", "02", "03", "04", "05", "06"]
       pairing_code:
         description: Your pairing code, only if this is not your repository (section 06)
         required: false
