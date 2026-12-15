@@ -1,5 +1,9 @@
 #include "my.h"
 
+/*
+** Turns every uppercase letter of str into lowercase, in place.
+** Returns str.
+*/
 char *my_strlowcase(char *str)
 {
     for (int i = 0; str[i] != '\0'; i++)
